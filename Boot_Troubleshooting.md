@@ -33,3 +33,4 @@ Accessing the M.2 adapter might shift device names (e.g., your boot drive changi
 The standard Roobi bootloader is too aggressive for multi-drive setups.
 *   **Fix**: Flash a standard **Mainline/Radxa U-Boot** to the SPI Flash.
 *   **Why**: Standard U-Boot implementations use standard fallback logic: "Scan M.2 (Fail) -> Scan SATA (Success!) -> Boot". They do not force a recovery wizard just because the first drive is empty.
+*   **How-To**: See the **[Building a Custom Bootloader](Advanced_Bootloader_Build)** guide for full instructions on creating a fixed binary.

@@ -1,7 +1,10 @@
 # Building a Custom Bootloader
-Since the default Roobi bootloader has aggressive fallback logic that breaks multi-drive setups, the ultimate fix for the "Time Capsule" is to maintain a custom fork of the Radxa BSP (Board Support Package).
+Since the default Roobi bootloader has aggressive fallback logic that breaks multi-drive setups (see **[Boot Issues with M.2 SATA Adapters](Boot_Troubleshooting)**), the ultimate fix for the "Time Capsule" is to maintain a custom fork of the Radxa BSP (Board Support Package).
 
-**Fork Location**: [https://github.com/nyecov/radxa-bsp](https://github.com/nyecov/radxa-bsp)
+*   **Official Repo**: [https://github.com/radxa-repo/bsp](https://github.com/radxa-repo/bsp)
+*   **My Fork**: [https://github.com/nyecov/radxa-bsp](https://github.com/nyecov/radxa-bsp)
+
+> **Note**: This fork exists solely to safeguard a snapshot of the working build system, ensuring that I can always rebuild the bootloader even if the official repository is changed or deleted.
 
 ---
 
