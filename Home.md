@@ -81,3 +81,8 @@ The `rsdk` (Radxa Software Development Kit) tool allows for full OS image custom
 ## 6. Resources & Downloads
 *   **Images**: Hosted on [AnyRoobi Release Assets](https://github.com/nyecov/AnyRoobi/releases).
 *   **Schematics**: V1.1 and V1.2 schemas available in the Hardware Reference section.
+
+---
+
+## 7. Troubleshooting
+*   **[Boot Issues with M.2 SATA Adapters](Boot_Troubleshooting)**: Solutions for when the system fails to boot with an M.2 expansion card installed.
