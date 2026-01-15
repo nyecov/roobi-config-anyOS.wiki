@@ -87,6 +87,7 @@ The `rsdk` (Radxa Software Development Kit) tool allows for full OS image custom
 ## 7. Troubleshooting
 *   **[Boot Issues with M.2 SATA Adapters](Boot_Troubleshooting)**: Solutions for when the system fails to boot (Netinstall loop) with an M.2 expansion card installed.
 
-## 8. Downloads
-*   **Images**: Hosted on [AnyRoobi Release Assets](https://github.com/nyecov/AnyRoobi/releases).
+## 9. Advanced Topics
+*   **[Building a Custom Bootloader](Advanced_Bootloader_Build)**: Guide to using the forked Radxa BSP to compile a custom U-Boot that fixes boot priority issues.
+
 
