@@ -78,11 +78,15 @@ The `rsdk` (Radxa Software Development Kit) tool allows for full OS image custom
 
 ---
 
-## 6. Resources & Downloads
-*   **Images**: Hosted on [AnyRoobi Release Assets](https://github.com/nyecov/AnyRoobi/releases).
-*   **Schematics**: V1.1 and V1.2 schemas available in the Hardware Reference section.
-
----
+## 6. Project Documentation
+*   **[OS Configuration Guide](OS_Configuration_Guide)**: Learn how to edit JSON files, generate UUIDs, and configure downloads.
+*   **[Custom Assets & Structure](Custom_Assets_Guide)**: Understanding the `assets` folder, shared utilities check (ARM vs x86), and the repo layout.
+*   **[Hardware Profiles](Hardware_Profiles)**: Reference for Roobi Device IDs (`ps009`, `ps006`, etc.).
+*   **[External References](External_References)**: Links to OpenWrt, Armbian, and Radxa documentation.
 
 ## 7. Troubleshooting
-*   **[Boot Issues with M.2 SATA Adapters](Boot_Troubleshooting)**: Solutions for when the system fails to boot with an M.2 expansion card installed.
+*   **[Boot Issues with M.2 SATA Adapters](Boot_Troubleshooting)**: Solutions for when the system fails to boot (Netinstall loop) with an M.2 expansion card installed.
+
+## 8. Downloads
+*   **Images**: Hosted on [AnyRoobi Release Assets](https://github.com/nyecov/AnyRoobi/releases).
+
